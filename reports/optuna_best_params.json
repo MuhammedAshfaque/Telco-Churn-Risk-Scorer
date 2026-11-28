@@ -1,0 +1,14 @@
+{
+  "model_name": "LogisticRegression",
+  "imbalance_method": "class_weight",
+  "n_trials": 40,
+  "objective_metric": "5-fold CV PR-AUC (average_precision)",
+  "best_cv_pr_auc": 0.6607,
+  "best_cv_roc_auc": 0.8458,
+  "best_params": {
+    "C": 0.5971821373709804,
+    "l1_ratio": 0.8613682035378677,
+    "solver": "saga",
+    "max_iter": 3000
+  }
+}

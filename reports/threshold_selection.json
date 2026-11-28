@@ -1,0 +1,28 @@
+{
+  "chosen_threshold": 0.33,
+  "cost_assumption": {
+    "cost_fp": 1.0,
+    "cost_fn": 5.0,
+    "description": "Missing a churner (FN) costs 5x a wasted retention offer (FP)."
+  },
+  "oof_at_chosen_threshold": {
+    "precision": 0.4369,
+    "recall": 0.9117,
+    "f1": 0.5907,
+    "fp": 1757,
+    "fn": 132,
+    "total_cost": 2417.0,
+    "avg_cost_per_customer": 0.429
+  },
+  "oof_at_default_0_50": {
+    "precision": 0.5176,
+    "recall": 0.7987,
+    "f1": 0.6281,
+    "fp": 1113,
+    "fn": 301,
+    "total_cost": 2618.0,
+    "avg_cost_per_customer": 0.4647
+  },
+  "oof_roc_auc": 0.8455,
+  "oof_pr_auc": 0.6579
+}
