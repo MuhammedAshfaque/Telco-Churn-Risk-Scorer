@@ -1,4 +1,5 @@
- # Telco Customer Churn Prediction
+# Telco Customer Churn Prediction
+
 
 End-to-end, leakage-free machine learning pipeline, SHAP explainability study, and interactive Streamlit risk-scoring application built on the IBM Telco Customer Churn dataset.
 
