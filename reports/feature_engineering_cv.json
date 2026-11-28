@@ -1,0 +1,262 @@
+{
+  "cv_folds": 5,
+  "train_rows": 5634,
+  "engineered_features": [
+    "tenure_group",
+    "num_services",
+    "avg_monthly_charge",
+    "has_streaming",
+    "has_protection_bundle",
+    "is_month_to_month_and_electronic_check"
+  ],
+  "models": {
+    "LogisticRegression": {
+      "without_engineered": {
+        "roc_auc": {
+          "mean": 0.8458,
+          "std": 0.0124
+        },
+        "pr_auc": {
+          "mean": 0.6599,
+          "std": 0.0197
+        },
+        "f1": {
+          "mean": 0.6289,
+          "std": 0.0213
+        },
+        "recall": {
+          "mean": 0.8027,
+          "std": 0.0369
+        },
+        "precision": {
+          "mean": 0.5173,
+          "std": 0.0168
+        },
+        "accuracy": {
+          "mean": 0.7488,
+          "std": 0.0136
+        }
+      },
+      "with_engineered": {
+        "roc_auc": {
+          "mean": 0.8455,
+          "std": 0.0104
+        },
+        "pr_auc": {
+          "mean": 0.6596,
+          "std": 0.0118
+        },
+        "f1": {
+          "mean": 0.6252,
+          "std": 0.0191
+        },
+        "recall": {
+          "mean": 0.7953,
+          "std": 0.0345
+        },
+        "precision": {
+          "mean": 0.5152,
+          "std": 0.0151
+        },
+        "accuracy": {
+          "mean": 0.7471,
+          "std": 0.012
+        }
+      },
+      "delta_with_minus_without": {
+        "roc_auc": -0.0003,
+        "pr_auc": -0.0003,
+        "f1": -0.0037,
+        "recall": -0.0074,
+        "precision": -0.0021,
+        "accuracy": -0.0017
+      }
+    },
+    "RandomForest": {
+      "without_engineered": {
+        "roc_auc": {
+          "mean": 0.8263,
+          "std": 0.0121
+        },
+        "pr_auc": {
+          "mean": 0.6151,
+          "std": 0.0305
+        },
+        "f1": {
+          "mean": 0.605,
+          "std": 0.0252
+        },
+        "recall": {
+          "mean": 0.6482,
+          "std": 0.0383
+        },
+        "precision": {
+          "mean": 0.5677,
+          "std": 0.0177
+        },
+        "accuracy": {
+          "mean": 0.7758,
+          "std": 0.0109
+        }
+      },
+      "with_engineered": {
+        "roc_auc": {
+          "mean": 0.8287,
+          "std": 0.0114
+        },
+        "pr_auc": {
+          "mean": 0.6155,
+          "std": 0.031
+        },
+        "f1": {
+          "mean": 0.6086,
+          "std": 0.0219
+        },
+        "recall": {
+          "mean": 0.6555,
+          "std": 0.0275
+        },
+        "precision": {
+          "mean": 0.568,
+          "std": 0.0185
+        },
+        "accuracy": {
+          "mean": 0.7764,
+          "std": 0.0114
+        }
+      },
+      "delta_with_minus_without": {
+        "roc_auc": 0.0024,
+        "pr_auc": 0.0004,
+        "f1": 0.0036,
+        "recall": 0.0073,
+        "precision": 0.0003,
+        "accuracy": 0.0006
+      }
+    },
+    "XGBoost": {
+      "without_engineered": {
+        "roc_auc": {
+          "mean": 0.8446,
+          "std": 0.0118
+        },
+        "pr_auc": {
+          "mean": 0.6641,
+          "std": 0.0196
+        },
+        "f1": {
+          "mean": 0.6302,
+          "std": 0.0173
+        },
+        "recall": {
+          "mean": 0.788,
+          "std": 0.0208
+        },
+        "precision": {
+          "mean": 0.5252,
+          "std": 0.0165
+        },
+        "accuracy": {
+          "mean": 0.7545,
+          "std": 0.0127
+        }
+      },
+      "with_engineered": {
+        "roc_auc": {
+          "mean": 0.8449,
+          "std": 0.0115
+        },
+        "pr_auc": {
+          "mean": 0.6634,
+          "std": 0.0209
+        },
+        "f1": {
+          "mean": 0.6289,
+          "std": 0.0187
+        },
+        "recall": {
+          "mean": 0.7826,
+          "std": 0.0197
+        },
+        "precision": {
+          "mean": 0.5257,
+          "std": 0.0191
+        },
+        "accuracy": {
+          "mean": 0.7547,
+          "std": 0.0148
+        }
+      },
+      "delta_with_minus_without": {
+        "roc_auc": 0.0003,
+        "pr_auc": -0.0007,
+        "f1": -0.0013,
+        "recall": -0.0054,
+        "precision": 0.0005,
+        "accuracy": 0.0002
+      }
+    },
+    "LightGBM": {
+      "without_engineered": {
+        "roc_auc": {
+          "mean": 0.8455,
+          "std": 0.012
+        },
+        "pr_auc": {
+          "mean": 0.6643,
+          "std": 0.0207
+        },
+        "f1": {
+          "mean": 0.6291,
+          "std": 0.0133
+        },
+        "recall": {
+          "mean": 0.7839,
+          "std": 0.0169
+        },
+        "precision": {
+          "mean": 0.5255,
+          "std": 0.0134
+        },
+        "accuracy": {
+          "mean": 0.7547,
+          "std": 0.0101
+        }
+      },
+      "with_engineered": {
+        "roc_auc": {
+          "mean": 0.8439,
+          "std": 0.0114
+        },
+        "pr_auc": {
+          "mean": 0.6604,
+          "std": 0.0249
+        },
+        "f1": {
+          "mean": 0.6286,
+          "std": 0.0161
+        },
+        "recall": {
+          "mean": 0.7813,
+          "std": 0.022
+        },
+        "precision": {
+          "mean": 0.526,
+          "std": 0.0146
+        },
+        "accuracy": {
+          "mean": 0.7551,
+          "std": 0.0112
+        }
+      },
+      "delta_with_minus_without": {
+        "roc_auc": -0.0016,
+        "pr_auc": -0.0039,
+        "f1": -0.0005,
+        "recall": -0.0026,
+        "precision": 0.0005,
+        "accuracy": 0.0004
+      }
+    }
+  }
+}
