@@ -2,9 +2,12 @@
 
 from __future__ import annotations
 
+import joblib
+import numpy as np
+import pandas as pd
 import pytest
 
-from src.predict import predict_one
+from src.predict import DEFAULT_MODEL_PATH, predict_one
 
 
 def _base_customer() -> dict[str, object]:
@@ -93,3 +96,18 @@ def test_predict_one_rejects_invalid_input(mutator) -> None:
     mutator(customer)
     with pytest.raises(ValueError):
         predict_one(customer)
+
+
+def test_pipeline_handles_unseen_category_in_predict_proba() -> None:
+    """FeatureEngineer + saved ColumnTransformer/pipeline handles unseen categories cleanly."""
+    pipeline = joblib.load(DEFAULT_MODEL_PATH)
+    row = _base_customer()
+    row["Contract"] = "Quarterly"
+    row["PaymentMethod"] = "Wire transfer"
+    df = pd.DataFrame([row])
+
+    probs = pipeline.predict_proba(df)
+    assert probs.shape == (1, 2)
+    assert np.all(np.isfinite(probs))
+    assert np.isclose(probs.sum(), 1.0)
+    assert 0.0 <= float(probs[0, 1]) <= 1.0

@@ -113,7 +113,7 @@ Evaluated **once** on `data/processed/test.csv` (1,409 rows, 26.54% churn) with 
 | **Expected Cost / Customer (5:1)** | 0.4847 (683.0 total) | **0.4123 (581.0 total)** | 0.4290 |
 | **Confusion Matrix (TN / FP / FN / TP)** | 747 / 288 / 79 / 295 | 599 / 436 / 29 / 345 | — |
 
-- **CV vs. Test Comparison:** ROC-AUC generalized within `-0.0033` (`0.8455` → `0.8422`) and recall/cost at `0.33` held closely (`0.9225` recall vs. `0.9117` OOF; `0.4123` cost vs. `0.4290` OOF). However, **PR-AUC dropped by `-0.0222` (`0.6579` → `0.6357`)** on the held-out split.
+- **CV vs. Test Comparison:** ROC-AUC generalized within `-0.0033` (`0.8455` → `0.8422`) and recall/cost at `0.33` held closely (`0.9225` recall vs. `0.9117` OOF; `0.4123` cost vs. `0.4290` OOF). However, **PR-AUC dropped by `-0.0222` (`0.6579` → `0.6357`)** on the held-out split; a 1,000-resample bootstrap on `test.csv` (`reports/pr_auc_ci.json`) places the 95% CI for test PR-AUC at **`0.5840 – 0.6860`**, which comfortably spans the OOF value and indicates the gap is consistent with finite-sample variance on 374 test positives.
 - **Informational 4-Model Test Comparison** *(selection was made via CV, not test metrics; evaluated at `0.50` default threshold)*:
   - `LogisticRegression (Tuned Final)`: ROC-AUC `0.8422`, PR-AUC `0.6357`, Brier `0.1669`, F1 `0.6165`, Cost `0.4847` (`0.4123` at `0.33`)
   - `RandomForest (class_weight)`: ROC-AUC `0.8255`, PR-AUC `0.6130`, Brier `0.1544`, F1 `0.5905`, Cost `0.6111`
