@@ -1,0 +1,804 @@
+{
+  "explainer": "shap.LinearExplainer",
+  "units": "log-odds",
+  "background_source": "data/processed/train.csv",
+  "background_rows": 5634,
+  "explained_source": "data/processed/test.csv",
+  "explained_rows": 1409,
+  "base_value_log_odds": -0.6344,
+  "chosen_threshold": 0.33,
+  "top_15_features": [
+    {
+      "feature": "tenure",
+      "feature_scaling": "StandardScaler (per 1 SD)",
+      "mean_abs_shap": 0.8362,
+      "mean_shap": 0.0217,
+      "std_shap": 0.9355,
+      "lr_coefficient_log_odds": -0.9374,
+      "raw_unit_coef_log_odds": -0.0382,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.4297,
+      "mean_shap": -0.0049,
+      "std_shap": 0.4327,
+      "lr_coefficient_log_odds": 0.8728,
+      "raw_unit_coef_log_odds": 0.8728,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "Contract_Month-to-month",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.3808,
+      "mean_shap": -0.0015,
+      "std_shap": 0.3828,
+      "lr_coefficient_log_odds": 0.7692,
+      "raw_unit_coef_log_odds": 0.7692,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "InternetService_No",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.2936,
+      "mean_shap": -0.0051,
+      "std_shap": 0.357,
+      "lr_coefficient_log_odds": -0.8598,
+      "raw_unit_coef_log_odds": -0.8598,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "Contract_Two year",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.2882,
+      "mean_shap": 0.0022,
+      "std_shap": 0.3368,
+      "lr_coefficient_log_odds": -0.7904,
+      "raw_unit_coef_log_odds": -0.7904,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "StreamingMovies_Yes",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.2201,
+      "mean_shap": -0.0072,
+      "std_shap": 0.2254,
+      "lr_coefficient_log_odds": 0.4655,
+      "raw_unit_coef_log_odds": 0.4655,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "StreamingTV_Yes",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.2107,
+      "mean_shap": -0.0114,
+      "std_shap": 0.2157,
+      "lr_coefficient_log_odds": 0.4483,
+      "raw_unit_coef_log_odds": 0.4483,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.1774,
+      "mean_shap": 0.0003,
+      "std_shap": 0.1878,
+      "lr_coefficient_log_odds": 0.3975,
+      "raw_unit_coef_log_odds": 0.3975,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "has_streaming",
+      "feature_scaling": "StandardScaler (per 1 SD)",
+      "mean_abs_shap": 0.1717,
+      "mean_shap": 0.0064,
+      "std_shap": 0.1716,
+      "lr_coefficient_log_odds": -0.1717,
+      "raw_unit_coef_log_odds": -0.3433,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "PaperlessBilling_Yes",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.1651,
+      "mean_shap": 0.0017,
+      "std_shap": 0.1679,
+      "lr_coefficient_log_odds": 0.3423,
+      "raw_unit_coef_log_odds": 0.3423,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "OnlineSecurity_Yes",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.1633,
+      "mean_shap": 0.0028,
+      "std_shap": 0.1803,
+      "lr_coefficient_log_odds": -0.401,
+      "raw_unit_coef_log_odds": -0.401,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "tenure_group_49+m",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.1463,
+      "mean_shap": 0.0006,
+      "std_shap": 0.1571,
+      "lr_coefficient_log_odds": 0.3371,
+      "raw_unit_coef_log_odds": 0.3371,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "MultipleLines_Yes",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.1405,
+      "mean_shap": -0.0034,
+      "std_shap": 0.1421,
+      "lr_coefficient_log_odds": 0.2886,
+      "raw_unit_coef_log_odds": 0.2886,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "TechSupport_Yes",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.1387,
+      "mean_shap": 0.0042,
+      "std_shap": 0.1523,
+      "lr_coefficient_log_odds": -0.3391,
+      "raw_unit_coef_log_odds": -0.3391,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "TotalCharges",
+      "feature_scaling": "StandardScaler (per 1 SD)",
+      "mean_abs_shap": 0.0828,
+      "mean_shap": -0.0044,
+      "std_shap": 0.0987,
+      "lr_coefficient_log_odds": 0.1016,
+      "raw_unit_coef_log_odds": 0.0,
+      "effect_direction": "increases churn risk"
+    }
+  ],
+  "all_features_ranked": [
+    {
+      "feature": "tenure",
+      "feature_scaling": "StandardScaler (per 1 SD)",
+      "mean_abs_shap": 0.8362,
+      "mean_shap": 0.0217,
+      "std_shap": 0.9355,
+      "lr_coefficient_log_odds": -0.9374,
+      "raw_unit_coef_log_odds": -0.0382,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.4297,
+      "mean_shap": -0.0049,
+      "std_shap": 0.4327,
+      "lr_coefficient_log_odds": 0.8728,
+      "raw_unit_coef_log_odds": 0.8728,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "Contract_Month-to-month",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.3808,
+      "mean_shap": -0.0015,
+      "std_shap": 0.3828,
+      "lr_coefficient_log_odds": 0.7692,
+      "raw_unit_coef_log_odds": 0.7692,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "InternetService_No",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.2936,
+      "mean_shap": -0.0051,
+      "std_shap": 0.357,
+      "lr_coefficient_log_odds": -0.8598,
+      "raw_unit_coef_log_odds": -0.8598,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "Contract_Two year",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.2882,
+      "mean_shap": 0.0022,
+      "std_shap": 0.3368,
+      "lr_coefficient_log_odds": -0.7904,
+      "raw_unit_coef_log_odds": -0.7904,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "StreamingMovies_Yes",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.2201,
+      "mean_shap": -0.0072,
+      "std_shap": 0.2254,
+      "lr_coefficient_log_odds": 0.4655,
+      "raw_unit_coef_log_odds": 0.4655,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "StreamingTV_Yes",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.2107,
+      "mean_shap": -0.0114,
+      "std_shap": 0.2157,
+      "lr_coefficient_log_odds": 0.4483,
+      "raw_unit_coef_log_odds": 0.4483,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.1774,
+      "mean_shap": 0.0003,
+      "std_shap": 0.1878,
+      "lr_coefficient_log_odds": 0.3975,
+      "raw_unit_coef_log_odds": 0.3975,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "has_streaming",
+      "feature_scaling": "StandardScaler (per 1 SD)",
+      "mean_abs_shap": 0.1717,
+      "mean_shap": 0.0064,
+      "std_shap": 0.1716,
+      "lr_coefficient_log_odds": -0.1717,
+      "raw_unit_coef_log_odds": -0.3433,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "PaperlessBilling_Yes",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.1651,
+      "mean_shap": 0.0017,
+      "std_shap": 0.1679,
+      "lr_coefficient_log_odds": 0.3423,
+      "raw_unit_coef_log_odds": 0.3423,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "OnlineSecurity_Yes",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.1633,
+      "mean_shap": 0.0028,
+      "std_shap": 0.1803,
+      "lr_coefficient_log_odds": -0.401,
+      "raw_unit_coef_log_odds": -0.401,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "tenure_group_49+m",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.1463,
+      "mean_shap": 0.0006,
+      "std_shap": 0.1571,
+      "lr_coefficient_log_odds": 0.3371,
+      "raw_unit_coef_log_odds": 0.3371,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "MultipleLines_Yes",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.1405,
+      "mean_shap": -0.0034,
+      "std_shap": 0.1421,
+      "lr_coefficient_log_odds": 0.2886,
+      "raw_unit_coef_log_odds": 0.2886,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "TechSupport_Yes",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.1387,
+      "mean_shap": 0.0042,
+      "std_shap": 0.1523,
+      "lr_coefficient_log_odds": -0.3391,
+      "raw_unit_coef_log_odds": -0.3391,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "TotalCharges",
+      "feature_scaling": "StandardScaler (per 1 SD)",
+      "mean_abs_shap": 0.0828,
+      "mean_shap": -0.0044,
+      "std_shap": 0.0987,
+      "lr_coefficient_log_odds": 0.1016,
+      "raw_unit_coef_log_odds": 0.0,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "Dependents_Yes",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.0827,
+      "mean_shap": -0.0015,
+      "std_shap": 0.0904,
+      "lr_coefficient_log_odds": -0.1961,
+      "raw_unit_coef_log_odds": -0.1961,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "tenure_group_13-24m",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.0809,
+      "mean_shap": -0.0003,
+      "std_shap": 0.1148,
+      "lr_coefficient_log_odds": -0.325,
+      "raw_unit_coef_log_odds": -0.325,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "PhoneService_Yes",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.0735,
+      "mean_shap": -0.0052,
+      "std_shap": 0.1226,
+      "lr_coefficient_log_odds": -0.4344,
+      "raw_unit_coef_log_odds": -0.4344,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "OnlineBackup_Yes",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.0725,
+      "mean_shap": 0.005,
+      "std_shap": 0.0758,
+      "lr_coefficient_log_odds": -0.1624,
+      "raw_unit_coef_log_odds": -0.1624,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "tenure_group_25-48m",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.0482,
+      "mean_shap": 0.0018,
+      "std_shap": 0.0573,
+      "lr_coefficient_log_odds": -0.1392,
+      "raw_unit_coef_log_odds": -0.1392,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "has_protection_bundle",
+      "feature_scaling": "StandardScaler (per 1 SD)",
+      "mean_abs_shap": 0.0463,
+      "mean_shap": -0.0027,
+      "std_shap": 0.0472,
+      "lr_coefficient_log_odds": 0.0478,
+      "raw_unit_coef_log_odds": 0.0975,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "SeniorCitizen",
+      "feature_scaling": "StandardScaler (per 1 SD)",
+      "mean_abs_shap": 0.0454,
+      "mean_shap": -0.001,
+      "std_shap": 0.0614,
+      "lr_coefficient_log_odds": 0.0623,
+      "raw_unit_coef_log_odds": 0.1685,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "tenure_group_0-12m",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.035,
+      "mean_shap": 0.0008,
+      "std_shap": 0.0379,
+      "lr_coefficient_log_odds": 0.0813,
+      "raw_unit_coef_log_odds": 0.0813,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "DeviceProtection_Yes",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.0151,
+      "mean_shap": 0.0003,
+      "std_shap": 0.0158,
+      "lr_coefficient_log_odds": -0.0335,
+      "raw_unit_coef_log_odds": -0.0335,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "is_month_to_month_and_electronic_check",
+      "feature_scaling": "StandardScaler (per 1 SD)",
+      "mean_abs_shap": 0.0145,
+      "mean_shap": 0.0001,
+      "std_shap": 0.0165,
+      "lr_coefficient_log_odds": -0.0166,
+      "raw_unit_coef_log_odds": -0.0376,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "gender_Male",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.0093,
+      "mean_shap": 0.0002,
+      "std_shap": 0.0093,
+      "lr_coefficient_log_odds": 0.0186,
+      "raw_unit_coef_log_odds": 0.0186,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "PaymentMethod_Bank transfer (automatic)",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.0081,
+      "mean_shap": 0.0002,
+      "std_shap": 0.0097,
+      "lr_coefficient_log_odds": -0.0237,
+      "raw_unit_coef_log_odds": -0.0237,
+      "effect_direction": "decreases churn risk"
+    },
+    {
+      "feature": "Partner_Yes",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.0079,
+      "mean_shap": -0.0001,
+      "std_shap": 0.0079,
+      "lr_coefficient_log_odds": 0.0158,
+      "raw_unit_coef_log_odds": 0.0158,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "PaymentMethod_Credit card (automatic)",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.0,
+      "mean_shap": 0.0,
+      "std_shap": 0.0,
+      "lr_coefficient_log_odds": 0.0,
+      "raw_unit_coef_log_odds": 0.0,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "Contract_One year",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.0,
+      "mean_shap": 0.0,
+      "std_shap": 0.0,
+      "lr_coefficient_log_odds": 0.0,
+      "raw_unit_coef_log_odds": 0.0,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "PaymentMethod_Mailed check",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.0,
+      "mean_shap": 0.0,
+      "std_shap": 0.0,
+      "lr_coefficient_log_odds": 0.0,
+      "raw_unit_coef_log_odds": 0.0,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "InternetService_DSL",
+      "feature_scaling": "OneHot (0/1 unit)",
+      "mean_abs_shap": 0.0,
+      "mean_shap": 0.0,
+      "std_shap": 0.0,
+      "lr_coefficient_log_odds": 0.0,
+      "raw_unit_coef_log_odds": 0.0,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "avg_monthly_charge",
+      "feature_scaling": "StandardScaler (per 1 SD)",
+      "mean_abs_shap": 0.0,
+      "mean_shap": 0.0,
+      "std_shap": 0.0,
+      "lr_coefficient_log_odds": 0.0,
+      "raw_unit_coef_log_odds": 0.0,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "num_services",
+      "feature_scaling": "StandardScaler (per 1 SD)",
+      "mean_abs_shap": 0.0,
+      "mean_shap": 0.0,
+      "std_shap": 0.0,
+      "lr_coefficient_log_odds": 0.0,
+      "raw_unit_coef_log_odds": 0.0,
+      "effect_direction": "increases churn risk"
+    },
+    {
+      "feature": "MonthlyCharges",
+      "feature_scaling": "StandardScaler (per 1 SD)",
+      "mean_abs_shap": 0.0,
+      "mean_shap": 0.0,
+      "std_shap": 0.0,
+      "lr_coefficient_log_odds": 0.0,
+      "raw_unit_coef_log_odds": 0.0,
+      "effect_direction": "increases churn risk"
+    }
+  ],
+  "grouped_importance": [
+    {
+      "group": "Internet & Services",
+      "mean_abs_grouped_shap": 0.7308,
+      "sum_of_member_mean_abs_shap": 1.9755,
+      "n_features": 14,
+      "members": [
+        "InternetService_DSL",
+        "InternetService_Fiber optic",
+        "InternetService_No",
+        "PhoneService_Yes",
+        "MultipleLines_Yes",
+        "OnlineSecurity_Yes",
+        "OnlineBackup_Yes",
+        "DeviceProtection_Yes",
+        "TechSupport_Yes",
+        "StreamingTV_Yes",
+        "StreamingMovies_Yes",
+        "num_services",
+        "has_streaming",
+        "has_protection_bundle"
+      ]
+    },
+    {
+      "group": "Tenure & Lifecycle",
+      "mean_abs_grouped_shap": 0.7213,
+      "sum_of_member_mean_abs_shap": 1.1466,
+      "n_features": 5,
+      "members": [
+        "tenure",
+        "tenure_group_0-12m",
+        "tenure_group_13-24m",
+        "tenure_group_25-48m",
+        "tenure_group_49+m"
+      ]
+    },
+    {
+      "group": "Contract Type",
+      "mean_abs_grouped_shap": 0.5878,
+      "sum_of_member_mean_abs_shap": 0.669,
+      "n_features": 3,
+      "members": [
+        "Contract_Month-to-month",
+        "Contract_One year",
+        "Contract_Two year"
+      ]
+    },
+    {
+      "group": "Charges & Billing",
+      "mean_abs_grouped_shap": 0.1799,
+      "sum_of_member_mean_abs_shap": 0.2479,
+      "n_features": 4,
+      "members": [
+        "MonthlyCharges",
+        "TotalCharges",
+        "avg_monthly_charge",
+        "PaperlessBilling_Yes"
+      ]
+    },
+    {
+      "group": "Payment & Risk Interaction",
+      "mean_abs_grouped_shap": 0.1677,
+      "sum_of_member_mean_abs_shap": 0.2,
+      "n_features": 5,
+      "members": [
+        "PaymentMethod_Bank transfer (automatic)",
+        "PaymentMethod_Credit card (automatic)",
+        "PaymentMethod_Electronic check",
+        "PaymentMethod_Mailed check",
+        "is_month_to_month_and_electronic_check"
+      ]
+    },
+    {
+      "group": "Demographics",
+      "mean_abs_grouped_shap": 0.0904,
+      "sum_of_member_mean_abs_shap": 0.1453,
+      "n_features": 4,
+      "members": [
+        "SeniorCitizen",
+        "gender_Male",
+        "Partner_Yes",
+        "Dependents_Yes"
+      ]
+    }
+  ],
+  "sample_customers": {
+    "high_risk": {
+      "test_index": 1090,
+      "true_churn": 1,
+      "predicted_probability": 0.9551,
+      "base_value_log_odds": -0.6344,
+      "total_log_odds": 3.0581,
+      "top_5_factors": [
+        {
+          "feature": "tenure",
+          "shap_value": 1.2013,
+          "magnitude": 1.2013,
+          "direction": "increases churn risk",
+          "transformed_value": -1.2816
+        },
+        {
+          "feature": "InternetService_Fiber optic",
+          "shap_value": 0.4882,
+          "magnitude": 0.4882,
+          "direction": "increases churn risk",
+          "transformed_value": 1.0
+        },
+        {
+          "feature": "Contract_Month-to-month",
+          "shap_value": 0.3457,
+          "magnitude": 0.3457,
+          "direction": "increases churn risk",
+          "transformed_value": 1.0
+        },
+        {
+          "feature": "StreamingMovies_Yes",
+          "shap_value": 0.2835,
+          "magnitude": 0.2835,
+          "direction": "increases churn risk",
+          "transformed_value": 1.0
+        },
+        {
+          "feature": "StreamingTV_Yes",
+          "shap_value": 0.2737,
+          "magnitude": 0.2737,
+          "direction": "increases churn risk",
+          "transformed_value": 1.0
+        }
+      ],
+      "raw_profile": {
+        "gender": "Male",
+        "SeniorCitizen": 1,
+        "Partner": "Yes",
+        "Dependents": "No",
+        "tenure": 1,
+        "PhoneService": "Yes",
+        "MultipleLines": "Yes",
+        "InternetService": "Fiber optic",
+        "OnlineSecurity": "No",
+        "OnlineBackup": "No",
+        "DeviceProtection": "No",
+        "TechSupport": "No",
+        "StreamingTV": "Yes",
+        "StreamingMovies": "Yes",
+        "Contract": "Month-to-month",
+        "PaperlessBilling": "Yes",
+        "PaymentMethod": "Electronic check",
+        "MonthlyCharges": 95.1,
+        "TotalCharges": 95.1
+      }
+    },
+    "low_risk": {
+      "test_index": 162,
+      "true_churn": 0,
+      "predicted_probability": 0.01,
+      "base_value_log_odds": -0.6344,
+      "total_log_odds": -4.5945,
+      "top_5_factors": [
+        {
+          "feature": "tenure",
+          "shap_value": -1.5077,
+          "magnitude": 1.5077,
+          "direction": "decreases churn risk",
+          "transformed_value": 1.6085
+        },
+        {
+          "feature": "InternetService_No",
+          "shap_value": -0.6745,
+          "magnitude": 0.6745,
+          "direction": "decreases churn risk",
+          "transformed_value": 1.0
+        },
+        {
+          "feature": "Contract_Two year",
+          "shap_value": -0.5997,
+          "magnitude": 0.5997,
+          "direction": "decreases churn risk",
+          "transformed_value": 1.0
+        },
+        {
+          "feature": "Contract_Month-to-month",
+          "shap_value": -0.4235,
+          "magnitude": 0.4235,
+          "direction": "decreases churn risk",
+          "transformed_value": 0.0
+        },
+        {
+          "feature": "InternetService_Fiber optic",
+          "shap_value": -0.3847,
+          "magnitude": 0.3847,
+          "direction": "decreases churn risk",
+          "transformed_value": 0.0
+        }
+      ],
+      "raw_profile": {
+        "gender": "Female",
+        "SeniorCitizen": 0,
+        "Partner": "Yes",
+        "Dependents": "Yes",
+        "tenure": 72,
+        "PhoneService": "Yes",
+        "MultipleLines": "No",
+        "InternetService": "No",
+        "OnlineSecurity": "No",
+        "OnlineBackup": "No",
+        "DeviceProtection": "No",
+        "TechSupport": "No",
+        "StreamingTV": "No",
+        "StreamingMovies": "No",
+        "Contract": "Two year",
+        "PaperlessBilling": "No",
+        "PaymentMethod": "Bank transfer (automatic)",
+        "MonthlyCharges": 19.55,
+        "TotalCharges": 1463.45
+      }
+    },
+    "near_threshold": {
+      "test_index": 519,
+      "true_churn": 0,
+      "predicted_probability": 0.3291,
+      "base_value_log_odds": -0.6344,
+      "total_log_odds": -0.7124,
+      "top_5_factors": [
+        {
+          "feature": "tenure",
+          "shap_value": -0.9354,
+          "magnitude": 0.9354,
+          "direction": "decreases churn risk",
+          "transformed_value": 0.9979
+        },
+        {
+          "feature": "InternetService_Fiber optic",
+          "shap_value": 0.4882,
+          "magnitude": 0.4882,
+          "direction": "increases churn risk",
+          "transformed_value": 1.0
+        },
+        {
+          "feature": "Contract_Month-to-month",
+          "shap_value": -0.4235,
+          "magnitude": 0.4235,
+          "direction": "decreases churn risk",
+          "transformed_value": 0.0
+        },
+        {
+          "feature": "StreamingMovies_Yes",
+          "shap_value": 0.2835,
+          "magnitude": 0.2835,
+          "direction": "increases churn risk",
+          "transformed_value": 1.0
+        },
+        {
+          "feature": "PaymentMethod_Electronic check",
+          "shap_value": 0.2641,
+          "magnitude": 0.2641,
+          "direction": "increases churn risk",
+          "transformed_value": 1.0
+        }
+      ],
+      "raw_profile": {
+        "gender": "Female",
+        "SeniorCitizen": 0,
+        "Partner": "No",
+        "Dependents": "No",
+        "tenure": 57,
+        "PhoneService": "Yes",
+        "MultipleLines": "Yes",
+        "InternetService": "Fiber optic",
+        "OnlineSecurity": "No",
+        "OnlineBackup": "Yes",
+        "DeviceProtection": "No",
+        "TechSupport": "Yes",
+        "StreamingTV": "No",
+        "StreamingMovies": "Yes",
+        "Contract": "One year",
+        "PaperlessBilling": "No",
+        "PaymentMethod": "Electronic check",
+        "MonthlyCharges": 94.7,
+        "TotalCharges": 5468.95
+      }
+    }
+  },
+  "figures": {
+    "shap_summary_beeswarm": "reports\\figures\\shap_summary_beeswarm.png",
+    "shap_top15_bar": "reports\\figures\\shap_top15_bar.png",
+    "shap_grouped_importance": "reports\\figures\\shap_grouped_importance.png",
+    "high_risk": "reports\\figures\\shap_waterfall_high_risk.png",
+    "low_risk": "reports\\figures\\shap_waterfall_low_risk.png",
+    "near_threshold": "reports\\figures\\shap_waterfall_borderline.png"
+  }
+}
