@@ -1,4 +1,4 @@
-# Telco Customer Churn Prediction
+ # Telco Customer Churn Prediction
 
 End-to-end, leakage-free machine learning pipeline, SHAP explainability study, and interactive Streamlit risk-scoring application built on the IBM Telco Customer Churn dataset.
 
@@ -270,5 +270,6 @@ churn-prediction/
 - **Post-hoc probability calibration:** Fit Platt scaling (`CalibratedClassifierCV`) or isotonic regression on OOF predictions if downstream systems require true churn probabilities alongside cost-optimal decisions.
 - **Data & concept drift monitoring:** Track PSI / feature distribution shifts and rolling cohort churn rates once deployed.
 - **Controlled retention experiments:** Run randomized A/B tests on the `Elevated` (`0.33–0.70`) and `High` (`>= 0.70`) segments to measure true incremental retention uplift per dollar spent.
-#   T e l c o - C h u r n - R i s k - S c o r e r  
+#   T e l c o - C h u r n - R i s k - S c o r e r 
+ 
  
