@@ -1,0 +1,32 @@
+{
+  "source": "data/processed/train.csv (5-fold OOF predictions only; test set untouched)",
+  "train_rows": 5634,
+  "threshold": 0.33,
+  "elevated_cutoff": 0.7,
+  "bands": [
+    {
+      "band": "Low",
+      "score_range": "< 0.33",
+      "customer_count": 2514,
+      "share_of_customers": 0.4462,
+      "observed_churn_count": 132,
+      "observed_churn_rate": 0.0525
+    },
+    {
+      "band": "Elevated",
+      "score_range": "0.33 - 0.70",
+      "customer_count": 1777,
+      "share_of_customers": 0.3154,
+      "observed_churn_count": 502,
+      "observed_churn_rate": 0.2825
+    },
+    {
+      "band": "High",
+      "score_range": ">= 0.70",
+      "customer_count": 1343,
+      "share_of_customers": 0.2384,
+      "observed_churn_count": 861,
+      "observed_churn_rate": 0.6411
+    }
+  ]
+}
